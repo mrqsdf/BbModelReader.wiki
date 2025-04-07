@@ -1,0 +1,1 @@
+The `Resolution` class contain resolution of texture model
